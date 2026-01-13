@@ -12,7 +12,7 @@
   
   <input type="number" id="jumlah" placeholder="Masukan jumlah angka"/>
   <button onclick="cetak()">Cetak</button>
-  
+    <button onclick="cetakMundur()">CetakMundur</button>
   <div id="hasil"></div>
   
   <script>
@@ -28,6 +28,17 @@
         hasil += i + '<br>'
       } 
         // tampilkan hasil dari elemen div dengan id "hasil"
+        document.getElementById('hasil').innerHTML = hasil
+    }
+
+function cetakMundur() {
+      const jumlah = Number(document.getElementById('jumlah').value)
+      let hasil = ''
+      
+      //perulangan mundur dari jumlah sampai 1
+      for (let i = jumlah; i >= 1; i--) {
+        hasil += i + '<br>'
+      } 
         document.getElementById('hasil').innerHTML = hasil
     }
   </script>
